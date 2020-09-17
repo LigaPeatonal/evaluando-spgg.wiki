@@ -22,7 +22,10 @@ Se refiere a cuando en la sección de la banqueta existe algún elemento físico
 <img src="https://user-images.githubusercontent.com/50057640/93488706-f09a8580-f906-11ea-824c-17a86ee08c3d.png" height="250">
 <br> Desniveles
 </p>
-
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/93489046-5850d080-f907-11ea-854b-1a9459ebe116.png" height="250">
+<br> Construcciones ilegales
+</p>
 Referencias: 
 -
 ###### Imagen 1,2,3,4. [Project Sidewalk](https://sidewalk-spgg.cs.washington.edu/labelMap)
