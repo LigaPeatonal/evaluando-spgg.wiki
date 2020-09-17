@@ -18,6 +18,7 @@ Se refiere a cuando la superficie de la banqueta presenta irregularidades debido
 <img src="https://user-images.githubusercontent.com/50057640/93494379-41ad7800-f90d-11ea-8b21-008023ffa13c.png" height="250">
 <br> Hierba
 </p>
+<p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/93494826-c00a1a00-f90d-11ea-9ee2-88bbde245405.png" height="250">
 <br> Textura irregular
 </p>
