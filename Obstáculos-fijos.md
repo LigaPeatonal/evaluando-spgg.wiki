@@ -1,0 +1,24 @@
+### Descripción del problema:
+Se refiere a cuando en la sección de la banqueta existe algún elemento físico que está fijo a la misma y que por su ubicación, en la franja de circulación peatonal, representa una barrera para transitar libremente. Estos elementos pueden ser postes, casetas de teléfono, maceteros, bolardos (mal ubicados), tocones, rampas para sillas de ruedas, cables tensores, anuncios publicitarios, bancas, entre otros.
+<br>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/93485170-11f97280-f903-11ea-9f0a-f158f2811801.png" height="250">
+<br> Señalamientos
+</p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/93485609-87654300-f903-11ea-9558-2a64c9d0c2f4.png" height="250">
+<br> Árboles
+</p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/93486081-107c7a00-f904-11ea-8ff7-fa1be53c7fa4.png" height="250">
+<br> Postes
+</p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/93486326-5afdf680-f904-11ea-9467-6c725564d199.png" height="250">
+<br> Entradas a cocheras
+</p>
+
+Referencias: 
+-
+###### Imagen 1,2,3,4. [Project Sidewalk](https://sidewalk-spgg.cs.washington.edu/labelMap)
