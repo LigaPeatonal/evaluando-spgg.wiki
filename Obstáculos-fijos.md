@@ -18,6 +18,10 @@ Se refiere a cuando en la sección de la banqueta existe algún elemento físico
 <img src="https://user-images.githubusercontent.com/50057640/93486326-5afdf680-f904-11ea-9467-6c725564d199.png" height="250">
 <br> Entradas a cocheras
 </p>
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/93488706-f09a8580-f906-11ea-824c-17a86ee08c3d.png" height="250">
+<br> Desniveles
+</p>
 
 Referencias: 
 -
