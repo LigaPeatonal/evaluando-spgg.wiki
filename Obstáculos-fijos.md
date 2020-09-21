@@ -26,7 +26,10 @@ Se refiere a cuando en la sección de la banqueta existe algún elemento físico
 <img src="https://user-images.githubusercontent.com/50057640/93489046-5850d080-f907-11ea-854b-1a9459ebe116.png" height="250">
 <br> Construcciones ilegales
 </p>
-
+<p align="center">
+<img src="https://user-images.githubusercontent.com/50057640/93769604-55155780-fc1b-11ea-9883-333e5d8f394d.JPG" height="250">
+<br> Escalones
+</p>
 Referencias: 
 -
 ###### Imagen 1,2,3,4 [Project Sidewalk](https://sidewalk-spgg.cs.washington.edu/labelMap)
