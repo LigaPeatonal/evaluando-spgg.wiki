@@ -16,6 +16,7 @@ Se refiere a cuando en la sección de la banqueta existe algún elemento físico
 </p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/93486326-5afdf680-f904-11ea-9467-6c725564d199.png" height="250">
+<img src="https://user-images.githubusercontent.com/50057640/93770625-b4c03280-fc1c-11ea-9ca9-e605ed0980b4.JPG" height="250">
 <br> Entradas a cocheras
 </p>
 <p align="center">
