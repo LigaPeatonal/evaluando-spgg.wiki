@@ -20,6 +20,7 @@ Se refiere a cuando la superficie de la banqueta presenta irregularidades debido
 </p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/93494826-c00a1a00-f90d-11ea-9ee2-88bbde245405.png" height="250">
+<img src="https://user-images.githubusercontent.com/50057640/93770944-27311280-fc1d-11ea-8b97-124e0cea7060.JPG" height="250">
 <br> Textura irregular
 </p>
 
