@@ -20,6 +20,7 @@ Se refiere a cuando en la sección de la banqueta existe algún elemento físico
 </p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/93488706-f09a8580-f906-11ea-824c-17a86ee08c3d.png" height="250">
+<img src="https://user-images.githubusercontent.com/50057640/93770187-2a77ce80-fc1c-11ea-945f-3725fc469d93.JPG" height="250">
 <br> Desniveles
 </p>
 <p align="center">
