@@ -8,7 +8,7 @@ Se refiere a cuando en la sección de la banqueta existe algún elemento físico
 </p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/93489305-a534a700-f907-11ea-92bf-0484c4dd1a85.png" height="250">
-<br> Material de construcción
+<br> Material de obra en construcción
 </p>
 <p align="center">
 <img src="https://user-images.githubusercontent.com/50057640/93489459-d8773600-f907-11ea-9d1a-1a4d5b74b04a.png" height="250">
@@ -17,4 +17,4 @@ Se refiere a cuando en la sección de la banqueta existe algún elemento físico
 
 Referencias: 
 -
-###### Imagen 1,2,3 [Project Sidewalk](https://sidewalk-spgg.cs.washington.edu/labelMap)
+###### Imagenes [Project Sidewalk](https://sidewalk-spgg.cs.washington.edu/labelMap)
